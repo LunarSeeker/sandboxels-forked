@@ -1,4 +1,4 @@
-roomium = {
+elements.roomium = {
     behavior: behaviors.WALL,
     category: "special",
     color: "#ff7612",
